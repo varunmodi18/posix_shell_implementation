@@ -1,0 +1,10 @@
+exit
+ls
+pinfo
+pwd
+nproc
+nvidia-smi
+clear
+pinfo
+nvidia-smi
+ls -l
